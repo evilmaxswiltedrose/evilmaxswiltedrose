@@ -4,8 +4,7 @@
 
 
 
-
-                         $\color{#FF0000}{MILD~WIP!}$
+ $\color{#FF0000}{MILD~WIP!}$
 
  
 
