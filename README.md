@@ -4,6 +4,6 @@
 
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
 
- - MILD WIP
+<code style="color : name_color">MILD WIP</code>
  
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
