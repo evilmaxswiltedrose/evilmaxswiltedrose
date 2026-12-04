@@ -5,7 +5,7 @@
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
 
 
-<font color="red"> MILD WIP </font>
+$\color{#FF0000}{MILD~WIP!}$
 
  
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
