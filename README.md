@@ -4,6 +4,8 @@
 
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
 
-<code style="color : name_color">MILD WIP</code>
+
+<font color="red"> MILD WIP </font>
+
  
 ︶⊹︶︶⠀୨୧⠀︶︶⊹︶
