@@ -2,7 +2,7 @@
 
 
 
-$\color{#FF0000}{MILD~WIP!}$
+
 
  
 
