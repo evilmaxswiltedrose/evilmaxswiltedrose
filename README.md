@@ -1,8 +1,4 @@
-<img width="809" height="684" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/d9fef8cf-8d81-4021-941d-8f4c93fd0efd" />
-
-
-
-
+<img width="298" height="284" alt="IMG_5994" src="https://github.com/user-attachments/assets/e0eaf7a4-dab8-416d-adf0-afdbd723edb3" />
 
  
 
