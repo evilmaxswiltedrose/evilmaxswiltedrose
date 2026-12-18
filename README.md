@@ -1,4 +1,5 @@
-<img width="809" height="684" alt="ezgif com-gif-maker 2" src="https://github.com/user-attachments/assets/f5016ddf-3bbd-4c9a-b717-7a0ed8b88694" />
+<img width="809" height="684" alt="2026_12_18_0l9_Kleki" src="https://github.com/user-attachments/assets/efbd5a02-93b0-49be-be79-74a86afeee47" />
+
 
 
 
